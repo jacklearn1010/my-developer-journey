@@ -21,8 +21,8 @@ else:
 
 
 purchase_amount = float(input("Enter purchase amount: "))
-customer_membership = input("Are you a member? (yes/no): ")
-if purchase_amount > 1000 and customer_membership == "yes":
+customer_membership = input("Are you a member? (yes/no): ").strip().lower()
+if purchase_amount >= 1000 and customer_membership == "yes":
     discount = 20 / 100 * purchase_amount
     final_amount = purchase_amount - discount
     print("You are eligible for a 20% discount.")
