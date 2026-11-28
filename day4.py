@@ -1,10 +1,10 @@
-# Code	                Output
-# range(5)	            0, 1, 2, 3, 4
-# range(1, 6)	        1, 2, 3, 4, 5
-# range(2, 10)	        2, 3, 4, 5, 6, 7, 8, 9
-# range(1, 11, 2)	    1, 3, 5, 7, 9
-# range(10, 0, -1)	    10, 9, 8, ..., 1
-# range(start, stop, step)
+# # Code	                Output
+# # range(5)	            0, 1, 2, 3, 4
+# # range(1, 6)	        1, 2, 3, 4, 5
+# # range(2, 10)	        2, 3, 4, 5, 6, 7, 8, 9
+# # range(1, 11, 2)	    1, 3, 5, 7, 9
+# # range(10, 0, -1)	    10, 9, 8, ..., 1
+# # range(start, stop, step)
 
 for i in range(1, 20):
     print(i)
@@ -73,6 +73,6 @@ print("Initial balance:", balance)
 withdraw_amount = int(input("How much money do you want to withdraw?\nPls enter the amount: "))
 if withdraw_amount <= balance:
     balance -= withdraw_amount
-    print("Withdrawal successful.\n New balance:", balance ,"₹")
+    print("Withdrawal successful.\n Remaining balance:", balance ,"₹")
 else:
     print("Insufficient balance.")
